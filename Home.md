@@ -1,5 +1,7 @@
 ## U-Boot编译方法
 
+***注意：使用gcc 7.3.0无法正常工作。但是由于我之前的虚拟机镜像坏了，我也不知道正常的版本是多少……***
+
 ```
 export CROSS_COMPILE=mipsel-linux-gnu-
 make naivemips_thinpad_defconfig
